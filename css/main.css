@@ -1,0 +1,34 @@
+
+.header-background{
+    position: relative;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url("/assets/HD-wallpaper-peaceful-place-tree-anime-sky-sea-blue.jpg");
+    align-content: center;
+    justify-items: center;
+    height: 1200px;
+    
+}  
+.header-background h1, h5{
+    display: block;
+}
+h5{
+    font-size:20px;
+}
+h5:first-child {
+    position: relative;
+    right: 12.09rem;
+}
+h5:last-child{
+    position: relative;
+    left: 8rem;
+}
+
+.div-title{
+    font-size: 50px;
+    display: flex;
+    gap: 20px;
+}
+h1:last-child{
+    color: #FFCA1C
+}
