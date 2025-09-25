@@ -32,3 +32,19 @@ h5:last-child{
 h1:last-child{
     color: #FFCA1C
 }
+
+.container-about{
+    align-items: center;
+    justify-content: center;
+}
+
+.img-photo{
+    width: 350px;
+    height: 500px;
+    border-radius: 50px;
+    border: solid 7px #FFCA1C;
+}
+.div-about{
+
+    display:flex;
+}
